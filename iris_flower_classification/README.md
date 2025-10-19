@@ -1,21 +1,19 @@
 
 ---
 
-## 📂 Example: `iris_flower_classification/README.md`
-```markdown
-# 🌸 Iris Flower Classification
+🌸 Iris Flower Classification
 
-### 📋 Overview
+📋 Overview
 Classify iris flowers into three species — *Setosa*, *Versicolor*, or *Virginica* — based on petal and sepal measurements.
 
-### ⚙️ Tech Stack
+⚙️ Tech Stack
 - Python
 - Scikit-learn
 - Pandas
 - NumPy
 
-### 🚀 Steps to Run
-```bash
+🚀 Steps to Run
+
 pip install -r requirements.txt
 python iris_flower_classification.py
 

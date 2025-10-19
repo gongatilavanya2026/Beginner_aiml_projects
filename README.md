@@ -1,6 +1,6 @@
 # Beginner AI/ML Projects 🚀
 
-This repository contains 4 beginner-friendly machine learning projects to strengthen fundamental concepts like regression, classification, and NLP.
+This repository contains 4 beginner-friendly machine learning projects with fundamental concepts like regression, classification, and NLP.
 
 ## 📘 Projects Included
 1. **Iris Flower Classification** — Predicts flower species using Decision Tree.
@@ -24,4 +24,9 @@ pip install -r requirements.txt
 Each project is independent. Run like this:
 
 cd iris_flower_classification
+
 python iris_flower_classification.py
+
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Machine Learning](https://img.shields.io/badge/ML-Beginner-green)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
